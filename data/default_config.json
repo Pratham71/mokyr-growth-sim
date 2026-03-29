@@ -1,0 +1,8 @@
+{
+  "total_rounds": 5,
+  "economies": [
+    { "name": "Economy A", "P": 4, "S": 3, "M": 2, "O": 1, "R": 4, "Y": 0 },
+    { "name": "Economy B", "P": 3, "S": 2, "M": 1, "O": 4, "R": 1, "Y": 0 },
+    { "name": "Economy C", "P": 4, "S": 4, "M": 4, "O": 4, "R": 1, "Y": 0 }
+  ]
+}
